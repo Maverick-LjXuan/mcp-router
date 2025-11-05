@@ -2,6 +2,10 @@
 
 MCP Router is a service discovery and proxy for MCP (Model Control Protocol) services. It allows you to register, discover, and execute tools on remote MCP servers.
 
+<a href="https://glama.ai/mcp/servers/@Maverick-LjXuan/mcp-router">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Maverick-LjXuan/mcp-router/badge" alt="Router MCP server" />
+</a>
+
 ## Features
 
 1. **Service Discovery**: Register and search for MCP services using vector-based similarity search
